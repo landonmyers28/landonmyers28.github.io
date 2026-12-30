@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landon Myers | Aerospace Engineering Portfolio</title>
+<meta name="description" content="Engineering portfolio of Landon Myers, aerospace engineering student at Texas A&M University: CAD, CFD, and composite manufacturing.">
+<style>
+  :root { --ink:#111; --muted:#555; --rule:#ddd; --bg:#fff; --accent:#500000; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 Georgia, "Times New Roman", serif; }
+  a { color:var(--accent); }
+  nav { position:sticky; top:0; background:rgba(255,255,255,.96); border-bottom:1px solid var(--rule); z-index:10; }
+  nav .wrap { display:flex; justify-content:space-between; align-items:center; padding:12px 24px; max-width:960px; margin:0 auto; }
+  nav .name { font-weight:bold; text-decoration:none; color:var(--ink); }
+  nav ul { list-style:none; display:flex; gap:22px; margin:0; padding:0; font:15px/1 -apple-system, "Segoe UI", Arial, sans-serif; }
+  nav ul a { color:var(--ink); text-decoration:none; }
+  nav ul a:hover { color:var(--accent); }
+  main { max-width:960px; margin:0 auto; padding:0 24px; }
+  header.hero { padding:64px 0 48px; border-bottom:1px solid var(--rule); display:grid; grid-template-columns:1fr 220px; gap:40px; align-items:center; }
+  .hero img.headshot { width:220px; height:275px; object-fit:cover; border-radius:6px; border:1px solid var(--rule); }
+  .hero h1 { font-size:46px; margin:0 0 6px; line-height:1.1; }
+  .hero .sub { font-size:20px; margin:0 0 18px; }
+  .hero p.lead { max-width:640px; color:var(--muted); margin:0 0 26px; }
+  .buttons { display:flex; flex-wrap:wrap; gap:12px; font-family:-apple-system, "Segoe UI", Arial, sans-serif; }
+  .btn { display:inline-block; padding:10px 18px; border:1.5px solid var(--ink); color:var(--ink); text-decoration:none; font-size:15px; border-radius:4px; }
+  .btn.primary { background:var(--ink); color:#fff; }
+  .btn:hover { border-color:var(--accent); background:var(--accent); color:#fff; }
+  section { padding:56px 0; border-bottom:1px solid var(--rule); }
+  h2 { font-size:30px; margin:0 0 6px; }
+  h3 { font-size:21px; margin:34px 0 8px; }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 22px; font-family:-apple-system, "Segoe UI", Arial, sans-serif; }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 24px; padding:0; list-style:none; font:13px/1 -apple-system, "Segoe UI", Arial, sans-serif; }
+  .tags li { border:1px solid var(--rule); padding:6px 10px; border-radius:20px; }
+  figure { margin:22px 0; }
+  figure img { width:100%; height:auto; display:block; border:1px solid var(--rule); }
+  figcaption { font-size:14px; color:var(--muted); margin-top:8px; font-style:italic; }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .pair figure { margin:0; }
+  .highlight { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:26px 0; }
+  .stat { border:1px solid var(--rule); padding:18px; text-align:center; }
+  .stat b { display:block; font-size:30px; color:var(--accent); }
+  .stat span { font-size:14px; color:var(--muted); font-family:-apple-system, "Segoe UI", Arial, sans-serif; }
+  table { width:100%; border-collapse:collapse; font-size:15px; margin:12px 0 6px; }
+  th, td { border:1px solid var(--rule); padding:8px 10px; text-align:left; }
+  th { background:#f6f6f6; }
+  td.num, th.num { text-align:center; }
+  .note { font-size:14px; color:var(--muted); }
+  .exp { margin:0 0 28px; }
+  .exp h3 { margin:0; }
+  .exp .meta { margin:2px 0 10px; }
+  .exp ul { margin:0; padding-left:20px; }
+  footer { padding:40px 0 60px; text-align:center; color:var(--muted); font-size:15px; }
+  footer a { margin:0 10px; }
+  @media (max-width:700px) {
+    body { font-size:16px; }
+    nav ul { gap:14px; font-size:14px; }
+    nav .name { display:none; }
+    .hero h1 { font-size:36px; }
+    header.hero { padding:36px 0 36px; grid-template-columns:1fr; gap:22px; }
+    .hero img.headshot { width:140px; height:175px; order:-1; }
+    .pair, .highlight { grid-template-columns:1fr; }
+    table { font-size:13px; }
+    th, td { padding:6px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="name" href="#top">Landon Myers</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+
+<header class="hero">
+  <div>
+  <h1>Landon Myers</h1>
+  <p class="sub">B.S. Aerospace Engineering, Texas A&amp;M University &middot; Expected May 2028</p>
+  <p class="lead">Aerospace engineering student who takes parts from CAD design through CFD analysis to carbon-fiber fabrication. Aerodynamics Apprentice on Texas A&amp;M Formula SAE and Certified SOLIDWORKS Associate.</p>
+  <div class="buttons">
+    <a class="btn primary" href="files/Landon_Myers_Resume.pdf" target="_blank" rel="noopener">View R&eacute;sum&eacute;</a>
+    <a class="btn" href="files/Landon_Myers_Engineering_Portfolio.pdf" target="_blank" rel="noopener">Download Portfolio PDF</a>
+    <a class="btn" href="https://linkedin.com/in/landonmyers28" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  </div>
+  <img class="headshot" src="images/headshot.jpg" alt="Headshot of Landon Myers">
+</header>
+
+<section id="projects">
+  <h2>F1 Rear Wing Design and CFD Study</h2>
+  <p class="meta">June &ndash; September 2026 &middot; Independent project</p>
+  <ul class="tags"><li>SOLIDWORKS</li><li>STAR-CCM+</li><li>CFD</li><li>Multi-element airfoils</li></ul>
+
+  <figure><img src="images/hero-streamlines.jpg" alt="CFD streamlines over the rear wing, colored by velocity"></figure>
+
+  <p>I designed a three-element active rear wing inspired by Ferrari's 2026 SF-26 &ldquo;Macarena&rdquo; concept, built within FIA dimensional limits. Using CFD, I tested two design iterations, each in its closed (cornering) and open (straight-line) configuration, to refine the wing and measure how the active flaps trade downforce for drag.</p>
+
+  <div class="highlight">
+    <div class="stat"><b>3.73 &rarr; 5.46</b><span>Closed-mode efficiency (downforce/drag), Design 1 &rarr; Design 2</span></div>
+    <div class="stat"><b>79%</b><span>Drag reduction in open mode (Design 2)</span></div>
+    <div class="stat"><b>2.5M</b><span>Mesh cells per simulation</span></div>
+  </div>
+
+  <h3>Final Design</h3>
+  <div class="pair">
+    <figure><img src="images/cad-closed.jpg" alt="Rear wing CAD in closed configuration"><figcaption>Closed (cornering)</figcaption></figure>
+    <figure><img src="images/cad-open.jpg" alt="Rear wing CAD in open configuration"><figcaption>Open (straight-line): the linked flaps invert about a spanwise pivot while the mainplane stays fixed</figcaption></figure>
+  </div>
+  <p>The wing has a fixed mainplane and two linked upper flaps, with geometry reconstructed from reference photos and FIA dimensional limits. For Design 2, I removed the chordwise overlap between elements, reduced the slot gaps, and increased the airfoils' angles of attack. The smaller gaps helped delay flow separation and keep the boundary layer attached, allowing a higher angle of attack to produce more downforce.</p>
+
+  <h3>CFD Setup and Results</h3>
+  <table>
+    <tr><th>Solver</th><td>Steady RANS, k-&omega; SST turbulence model</td></tr>
+    <tr><th>Freestream</th><td>100 m/s</td></tr>
+    <tr><th>Mesh and run</th><td>2.5 million cells, 750 iterations</td></tr>
+    <tr><th>Reference area</th><td>Design 1: 0.35 m&sup2; &middot; Design 2: 0.42 m&sup2;</td></tr>
+  </table>
+  <table>
+    <tr><th>Case</th><th class="num">Downforce coeff.</th><th class="num">Drag coeff.</th><th class="num">Efficiency</th></tr>
+    <tr><td>Design 1, closed</td><td class="num">&minus;1.352</td><td class="num">0.362</td><td class="num">3.73</td></tr>
+    <tr><td>Design 1, open</td><td class="num">&minus;0.224</td><td class="num">0.097</td><td class="num">2.32</td></tr>
+    <tr><td>Design 2, closed</td><td class="num">&minus;2.088</td><td class="num">0.382</td><td class="num">5.46</td></tr>
+    <tr><td>Design 2, open</td><td class="num">&minus;0.223</td><td class="num">0.080</td><td class="num">2.78</td></tr>
+  </table>
+  <p class="note">Design 2 has a larger reference area, so efficiency (which does not depend on area) is the fairest comparison between designs.</p>
+  <figure><img src="images/results-chart.jpg" alt="Bar chart of downforce coefficient, drag coefficient, and efficiency for each design and configuration"></figure>
+  <p>Design 2 raised closed-mode efficiency by 46%. In absolute force, it produced about 85% more downforce for about 27% more drag, partly because of its larger planform. Switching to open mode cut drag by 73% for Design 1 and 79% for Design 2 at the cost of most of the downforce, which is acceptable on straights where cornering grip matters less.</p>
+
+  <h3>Velocity Fields, Mid-Span Section</h3>
+  <div class="pair">
+    <figure><img src="images/d1-closed.jpg" alt="Design 1 closed velocity field"><figcaption>Design 1, closed</figcaption></figure>
+    <figure><img src="images/d1-open.jpg" alt="Design 1 open velocity field"><figcaption>Design 1, open</figcaption></figure>
+    <figure><img src="images/d2-closed.jpg" alt="Design 2 closed velocity field"><figcaption>Design 2, closed</figcaption></figure>
+    <figure><img src="images/d2-open.jpg" alt="Design 2 open velocity field"><figcaption>Design 2, open</figcaption></figure>
+  </div>
+  <p>In Design 1's closed configuration, a low-speed wake leaving the upper flap shows early separation. With the gaps narrowed in Design 2, the closed wing acts like one continuous, highly cambered airfoil with a larger high-speed region underneath. In open mode, a separated region forms between the flaps, a clear target for cutting drag further in a future design.</p>
+
+  <h3>What I Learned</h3>
+  <p>I strengthened my SOLIDWORKS skills by modeling each element and assembling them so they move together between configurations, and I learned the full STAR-CCM+ workflow, from fluid domains and boundary conditions to prism-layer meshing and data extraction. The project also deepened my understanding of how multi-element airfoils interact and how slot gaps keep the boundary layer attached.</p>
+  <p class="note"><b>Limitations:</b> This is an isolated wing with no car body, beam wing, or diffuser, built from photo-based geometry rather than proprietary Ferrari data. The simulations are steady-state at a single speed with no wind tunnel validation, so the results compare configurations rather than predict real F1 performance.</p>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="exp">
+    <h3>Texas A&amp;M Formula SAE &mdash; Aerodynamics Apprentice</h3>
+    <p class="meta">September 2026 &ndash; Present &middot; College Station, TX</p>
+    <ul>
+      <li>Design multi-element aerodynamic parts in SOLIDWORKS for the 2026&ndash;27 race car within vehicle packaging, mounting, and manufacturing constraints.</li>
+      <li>Run 3D CFD in STAR-CCM+ to balance downforce and drag, and present results in team design reviews.</li>
+      <li>Manufacture carbon-fiber parts through mold prep, vacuum-bagged layups, and assembly onto the car.</li>
+    </ul>
+  </div>
+  <div class="exp">
+    <h3>Skills</h3>
+    <ul class="tags" style="margin-top:10px">
+      <li>SOLIDWORKS (CSWA)</li><li>Onshape</li><li>STAR-CCM+</li><li>MATLAB</li><li>Simulink</li><li>Python</li><li>Carbon-fiber composite layup</li><li>Data analysis</li><li>LaTeX</li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>Outside of engineering, the gym is one of my biggest passions. I started training in 2022, focusing on progressive overload and consistency, and I track my progress by adding weight without sacrificing form. So far, I've reached a 275 lb bench press, 365 lb squat, and 420 lb deadlift. It has taught me the same discipline and patience I bring to engineering: steady improvement comes from doing the fundamentals right and building on them over time.</p>
+  <p>I've also been going to Texas A&amp;M football games since I was three years old, and I love watching college football and the NFL in my free time. More recently, my dad got me hooked on Formula 1, and the engineering behind the cars is what motivated me to start my rear wing project.</p>
+  <p>I'm also an Eagle Scout. I was involved in Scouting from first grade through my senior year of high school. As an Assistant Senior Patrol Leader, I helped teach younger scouts the skills I had learned. At Philmont Scout Ranch, I led my crew on a 12-day, 100-mile trek, which taught me how to lead a team and work through difficult situations in high-pressure environments. For my Eagle project, I led the construction of benches for my local animal shelter during COVID, when adopting families were required to wait outside. Scouting gave me leadership and life skills I still use every day.</p>
+</section>
+
+</main>
+
+<footer id="contact">
+  <p><b>Get in touch</b></p>
+  <p>
+    <a href="mailto:lkmyers2028@gmail.com">lkmyers2028@gmail.com</a>
+    <a href="https://linkedin.com/in/landonmyers28" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="files/Landon_Myers_Resume.pdf" target="_blank" rel="noopener">R&eacute;sum&eacute;</a>
+  </p>
+</footer>
+
+</body>
+</html>
